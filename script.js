@@ -27,7 +27,11 @@ function renderPrices(prices) {
         const formattedHour = formatHour(item.hour);
         const formattedPrice = formatPrice(item.price);
         const li = document.createElement('li');
-        li.textContent = `${formattedHour} - ${formattedPrice}`;
+        const priceText = document.createElement('span');
+        const hourText = document.createElement('span');
+        priceText.textContent = formattedPrice;
+        hourText.textContent = formattedHour;
+        li.append(hourText, priceText);
         priceList.appendChild(li);
     }
 }
