@@ -52,3 +52,19 @@ main {
 .summary .average-price {
     border-left-color: var(--color-accent);
 }
+
+.price-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.price-list li {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 4px;
+}
